@@ -4,7 +4,7 @@ header("Content-Type: application/json; charset=UTF-8");
 header("Access-Control-Allow-Methods: POST, GET");
 header("Access-Control-Allow-Headers: Content-Type");
 
-// Konfigurasi Database (Sesuaikan jika Anda menggunakan password di database)
+// Konfigurasi Database (Sesuaikan jika menggunakan password di database)
 $host = "localhost";
 $db_name = "db_simponi";
 $username = "root";
